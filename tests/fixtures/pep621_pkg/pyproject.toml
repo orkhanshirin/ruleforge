@@ -1,0 +1,10 @@
+[project]
+name = "pep621-demo"
+version = "0.1.0"
+dependencies = [
+    "django>=4.2",
+    "black>=24.0",
+]
+
+[tool.ruff]
+line-length = 88
