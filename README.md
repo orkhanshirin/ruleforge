@@ -25,7 +25,7 @@ Logs go to **stderr** only so stdio MCP stays clean.
 Dependencies live in [`pyproject.toml`](pyproject.toml). Install the environment (runtime + dev tools such as pytest):
 
 ```bash
-cd hackcafe_project/ruleforge
+cd ruleforge
 uv sync --group dev
 ```
 
@@ -38,7 +38,7 @@ UV_INDEX_URL=https://pypi.org/simple uv sync --group dev
 ## Run locally
 
 ```bash
-cd hackcafe_project/ruleforge
+cd ruleforge
 uv run python server.py
 ```
 
@@ -55,7 +55,7 @@ For Railway, Render, Fly.io, etc., set **`RULEFORGE_TRANSPORT=http`** and **`POR
 Do this once so `.venv` exists:
 
 ```bash
-cd hackcafe_project/ruleforge
+cd /ruleforge
 uv sync
 ```
 
@@ -71,9 +71,9 @@ Replace `RF` with your absolute Ruleforge path (the folder that contains `pyproj
       "args": [
         "run",
         "--directory",
-        "/ABSOLUTE/PATH/TO/hackcafe_project/ruleforge",
+        "/ABSOLUTE/PATH/TO/ruleforge",
         "python",
-        "/ABSOLUTE/PATH/TO/hackcafe_project/ruleforge/server.py"
+        "/ABSOLUTE/PATH/TO/ruleforge/server.py"
       ]
     }
   }
@@ -90,9 +90,9 @@ After `uv sync`, this avoids `uv` entirely:
 {
   "mcpServers": {
     "ruleforge": {
-      "command": "/ABSOLUTE/PATH/TO/hackcafe_project/ruleforge/.venv/bin/python",
-      "args": ["/ABSOLUTE/PATH/TO/hackcafe_project/ruleforge/server.py"],
-      "cwd": "/ABSOLUTE/PATH/TO/hackcafe_project/ruleforge"
+      "command": "/ABSOLUTE/PATH/TO/ruleforge/.venv/bin/python",
+      "args": ["/ABSOLUTE/PATH/TO/ruleforge/server.py"],
+      "cwd": "/ABSOLUTE/PATH/TO/ruleforge"
     }
   }
 }
@@ -153,7 +153,7 @@ Walk and sampling are intentionally bounded:
 ## Tests
 
 ```bash
-cd hackcafe_project/ruleforge
+cd /ruleforge
 uv run pytest
 ```
 
